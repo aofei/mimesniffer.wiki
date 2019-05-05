@@ -1,4 +1,4 @@
-Welcome to the MIMESniffer wiki, a collection of information about this project.
+Welcome to the MIMESniffer wiki, a collection of information about MIMESniffer.
 
 This wiki is open to editing by any member of the MIMESniffer community with a GitHub account.
 
