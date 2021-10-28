@@ -1,1 +1,0 @@
-* [stretchr/testify](https://github.com/stretchr/testify): It provides a guarantee for MIMESniffer can serve properly
